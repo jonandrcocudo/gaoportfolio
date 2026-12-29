@@ -1,443 +1,190 @@
 <!DOCTYPE html>
-
-<html data-current-lang="en" lang="en">
+<html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0, maximum-scale=5.0" name="viewport"/>
-<title>Gao | Video Editor for YouTube, TikTok, Motion Manga, Gaming &amp; VFX</title>
-<meta content="Hire Gao (@gaoeditor) for YouTube videos, TikToks, Shorts, motion manga, gaming edits, lore videos, 3D/VFX and thumbnails. Quotes are sent privately after the brief." name="description"/>
-<meta content="video editor, YouTube video editor, TikTok video editor, gaming video editor, motion manga editor, VFX editor, 3D video editing, pixel art edit, lore video editor, thumbnail designer, Shorts editor, Reels editor, high retention editing, Gao editor, @gaoeditor" name="keywords"/>
-<meta content="Gao" name="author"/>
-<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
-<meta content="#020204" name="theme-color"/>
-<meta content="telephone=no" name="format-detection"/>
-<meta content="dark" name="color-scheme"/>
-<link href="https://gaoportfolio.vercel.app/" rel="canonical"/>
-<meta content="website" property="og:type"/>
-<meta content="Gao | Video Editor for Gaming, Motion Manga, TikTok &amp; YouTube" property="og:title"/>
-<meta content="Video editing portfolio focused on gaming, lore, motion manga, 3D/VFX, TikTok, YouTube and thumbnails. Brief-based quotes sent privately." property="og:description"/>
-<meta content="https://gaoportfolio.vercel.app/" property="og:url"/>
-<meta content="https://gaoportfolio.vercel.app/imagens/optimized/gao-portfolio-preview.jpg" property="og:image"/>
-<meta content="Gao video editing and motion design portfolio preview" property="og:image:alt"/>
-<meta content="Gao Portfolio" property="og:site_name"/>
-<meta content="en_US" property="og:locale"/>
-<meta content="pt_BR" property="og:locale:alternate"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Gao | Video Editor for YouTube, TikTok, Gaming &amp; VFX" name="twitter:title"/>
-<meta content="Gaming, lore, motion manga, 3D/VFX, YouTube and TikTok editing. Send a brief for a private custom quote." name="twitter:description"/>
-<meta content="https://gaoportfolio.vercel.app/imagens/optimized/gao-portfolio-preview.jpg" name="twitter:image"/>
-<meta content="@gaoeditor" name="twitter:site"/>
-<meta content="@gaoeditor" name="twitter:creator"/>
-<link href="https://gaoportfolio.vercel.app/" hreflang="x-default" rel="alternate"/>
-<link href="https://gaoportfolio.vercel.app/?lang=en" hreflang="en" rel="alternate"/>
-<link href="https://gaoportfolio.vercel.app/?lang=pt" hreflang="pt-BR" rel="alternate"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://cdnjs.cloudflare.com" rel="preconnect"/>
-<link href="https://img.youtube.com" rel="preconnect"/>
-<link href="https://www.youtube.com" rel="dns-prefetch"/>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
-<link as="image" fetchpriority="high" href="imagens/optimized/20260430-194126.webp" rel="preload" type="image/webp"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gao | Video editor for gaming, horror and story channels</title>
+<meta name="description" content="Gao edits YouTube videos, Shorts and motion for gaming, horror and story channels. Watch the work, then send a brief and get a price before anything starts.">
+<meta name="author" content="Gao">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#070d1a">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://gaoportfolio.vercel.app/">
+<link rel="alternate" hreflang="x-default" href="https://gaoportfolio.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://gaoportfolio.vercel.app/?lang=en">
+<link rel="alternate" hreflang="pt-BR" href="https://gaoportfolio.vercel.app/?lang=pt">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gao Portfolio">
+<meta property="og:title" content="Gao | Video editor for gaming, horror and story channels">
+<meta property="og:description" content="Gao edits YouTube videos, Shorts and motion for gaming, horror and story channels. Watch the work, then send a brief and get a price before anything starts.">
+<meta property="og:url" content="https://gaoportfolio.vercel.app/">
+<meta property="og:image" content="https://gaoportfolio.vercel.app/imagens/site/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gao, video editor for gaming, horror and story channels">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@gaoeditor">
+<link rel="icon" href="imagens/site/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="imagens/site/icon.png">
 <script>
-    // Respect the visitor's reduced-motion preference. ?motion=on is an
-    // intentional opt-in; ?motion=off always keeps the presentation still.
-    (function(){
-      var off = false;
-      try {
-        var motion = new URLSearchParams(location.search).get('motion');
-        var prefersStill = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        off = motion === 'off' || (motion !== 'on' && prefersStill);
-      } catch(e) {}
-      document.documentElement.classList.toggle('motion-on', !off);
-      document.documentElement.classList.toggle('motion-reduced', off);
-      document.documentElement.dataset.motion = off ? 'off' : 'on';
-    })();
-  </script>
-<link href="style.css" rel="stylesheet"/>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://gaoportfolio.vercel.app/#website",
-      "url": "https://gaoportfolio.vercel.app/",
-      "name": "Gao Portfolio",
-      "alternateName": "Gao Editor Portfolio",
-      "inLanguage": [
-        "en",
-        "pt-BR"
-      ],
-      "description": "Portfolio and service page for Gao, a high-retention video editor, motion designer and thumbnail designer."
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://gaoportfolio.vercel.app/#webpage",
-      "url": "https://gaoportfolio.vercel.app/",
-      "name": "Gao | Video Editor for YouTube, TikTok, Motion Manga, Gaming & VFX",
-      "description": "Hire Gao (@gaoeditor) for YouTube videos, TikToks, Shorts, motion manga, gaming edits, lore videos, 3D/VFX and thumbnails. Quotes are sent privately after the brief.",
-      "isPartOf": {
-        "@id": "https://gaoportfolio.vercel.app/#website"
-      },
-      "about": {
-        "@id": "https://gaoportfolio.vercel.app/#gao"
-      },
-      "primaryImageOfPage": {
-        "@type": "ImageObject",
-        "url": "https://gaoportfolio.vercel.app/imagens/optimized/gao-portfolio-preview.jpg"
-      }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://gaoportfolio.vercel.app/#gao",
-      "name": "Gao",
-      "alternateName": [
-        "Gao Joia",
-        "@gaoeditor"
-      ],
-      "url": "https://gaoportfolio.vercel.app/",
-      "image": "https://gaoportfolio.vercel.app/imagens/optimized/20260430-194126.webp",
-      "email": "mailto:autenticogums@gmail.com",
-      "telephone": "+55 27 99740-7774",
-      "jobTitle": "Video Editor, Motion Designer and Thumbnail Designer",
-      "description": "Internet-native video editor focused on gaming videos, lore, motion manga, 3D/VFX, pixel art edits, hooks, retention, thumbnails and sound design for creators and brands.",
-      "sameAs": [
-        "https://x.com/gaoeditor",
-        "https://instagram.com/angelismo_gao",
-        "https://tiktok.com/@gaojoia",
-        "https://api.whatsapp.com/send?phone=5527997407774"
-      ],
-      "knowsAbout": [
-        "Video Editing",
-        "YouTube Editing",
-        "TikTok Editing",
-        "Instagram Reels Editing",
-        "Shorts Editing",
-        "Motion Design",
-        "Thumbnail Design",
-        "After Effects",
-        "Premiere Pro",
-        "Blender",
-        "Motion Manga",
-        "Gaming Video Editing",
-        "Lore Video Editing",
-        "3D VFX",
-        "Pixel Art Edits",
-        "Content Retention"
-      ],
-      "availableLanguage": [
-        "English",
-        "Portuguese"
-      ]
-    },
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://gaoportfolio.vercel.app/#service",
-      "name": "Gao Video Editing Services",
-      "url": "https://gaoportfolio.vercel.app/",
-      "image": "https://gaoportfolio.vercel.app/imagens/optimized/gao-portfolio-preview.jpg",
-      "provider": {
-        "@id": "https://gaoportfolio.vercel.app/#gao"
-      },
-      "areaServed": "Worldwide",
-      "availableLanguage": [
-        "English",
-        "Portuguese"
-      ],
-      "serviceType": [
-        "Short-form Video Editing",
-        "YouTube Editing",
-        "Reels Editing",
-        "TikTok Editing",
-        "Motion Design",
-        "Thumbnail Design",
-        "Visual Content Design",
-        "Gaming Video Editing",
-        "Motion Manga Editing",
-        "3D and VFX Editing",
-        "Lore Video Editing"
-      ],
-      "description": "High-retention video editing, motion design, VFX and thumbnail support quoted privately by brief, scope, deadline and complexity."
-    }
-  ]
-}
-  </script>
+(function () {
+  var q = new URLSearchParams(location.search).get('lang'), s = null;
+  try { s = localStorage.getItem('gao_lang'); } catch (e) {}
+  var l = q || s || navigator.language || 'en';
+  document.documentElement.lang = /^pt/i.test(l) ? 'pt-BR' : 'en';
+  document.documentElement.classList.add('js');
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Manrope:wght@400;600;700&display=swap">
+<link rel="preload" as="image" href="imagens/site/horror-essay.webp" type="image/webp" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://gaoportfolio.vercel.app/#website", "url": "https://gaoportfolio.vercel.app/", "name": "Gao Portfolio", "inLanguage": ["en", "pt-BR"]}, {"@type": "Person", "@id": "https://gaoportfolio.vercel.app/#gao", "name": "Gao", "alternateName": ["GaoTistic", "Gao Joia", "@gaoeditor"], "url": "https://gaoportfolio.vercel.app/", "image": "https://gaoportfolio.vercel.app/imagens/site/gao.webp", "email": "mailto:autenticogums@gmail.com", "telephone": "+55 27 99740-7774", "jobTitle": "Video Editor and Motion Designer", "description": "Gao edits YouTube videos, Shorts and motion for gaming, horror and story channels. Watch the work, then send a brief and get a price before anything starts.", "sameAs": ["https://www.youtube.com/@GaoTistic", "https://www.instagram.com/gaotistic/", "https://x.com/gaoeditor", "https://www.tiktok.com/@gaojoia"], "knowsAbout": ["Video Editing", "Motion Design", "Premiere Pro", "After Effects", "Blender", "Sound Design", "Thumbnail Design", "Motion Manga"], "knowsLanguage": ["en", "pt-BR"]}, {"@type": "ProfessionalService", "@id": "https://gaoportfolio.vercel.app/#service", "name": "Gao Video Editing", "url": "https://gaoportfolio.vercel.app/", "image": "https://gaoportfolio.vercel.app/imagens/site/og.jpg", "telephone": "+55 27 99740-7774", "founder": {"@id": "https://gaoportfolio.vercel.app/#gao"}, "address": {"@type": "PostalAddress", "addressCountry": "BR"}, "areaServed": "Worldwide"}]}</script>
 </head>
 <body>
-<div aria-hidden="true" class="scroll-progress" id="scroll-progress"></div>
-
-
-
-<div aria-hidden="true" class="grain"></div>
-<div aria-hidden="true" class="bg">
-<div class="bg__orb bg__orb--cyan"></div>
-<div class="bg__orb bg__orb--pink"></div>
-<div class="bg__mesh"></div>
-<div class="bg__grid"></div>
-<div class="bg__scan"></div>
-<div class="bg__stars" id="bg-stars"></div>
-<div class="bg__rings"></div>
-<div class="bg__comets" id="bg-comets"></div>
-<div class="bg__particles" id="bg-particles"></div>
-</div>
-<header class="header" id="top">
-<nav aria-label="Main navigation" class="nav container">
-<a aria-label="Gao home" class="logo" href="#top">Gao<span>_</span></a>
-<div class="nav__menu" id="nav-menu">
-<button aria-label="Close menu" class="nav__close" id="nav-close"><i aria-hidden="true" class="fas fa-times"></i></button>
-<a class="nav__link" href="#work"><span data-lang="en">Work</span><span data-lang="pt">Vídeos</span></a>
-<a class="nav__link" href="#services"><span data-lang="en">Services</span><span data-lang="pt">Serviços</span></a>
-<a class="nav__link" href="#about"><span data-lang="en">About</span><span data-lang="pt">Sobre</span></a>
-<a class="nav__link" href="#contact"><span data-lang="en">Contact</span><span data-lang="pt">Contato</span></a>
-</div>
-<div class="nav__actions">
-<span class="hud-tc"><i></i><b>GAO / EDIT</b></span>
-<button aria-label="Switch language" class="lang" id="lang-btn" type="button">EN/PT</button>
-<a class="nav__cta contact-choice-trigger" href="#"><span data-lang="en">Get quote</span><span data-lang="pt">Orçamento</span></a>
-<button aria-expanded="false" aria-label="Open menu" class="nav__toggle" id="nav-toggle" type="button"><i aria-hidden="true" class="fas fa-bars"></i></button>
-</div>
+<svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false"><symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol><symbol id="i-instagram" viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol><symbol id="i-youtube" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></symbol><symbol id="i-discord" viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="M2 4h20v16H2zm2.4 2L12 12.3 19.6 6zM4 8.2V18h16V8.2l-8 6.6z"/></symbol></svg>
+<a class="skip" href="#main"><span data-l="en">Skip to content</span><span data-l="pt" lang="pt-BR">Pular para o conteúdo</span></a>
+<header class="top" id="top">
+<div class="wrap top__in">
+<a class="logo" href="#top" aria-label="Gao">Gao<i>_</i></a>
+<nav class="nav" aria-label="Menu">
+<a href="#work"><span data-l="en">Work</span><span data-l="pt" lang="pt-BR">Trabalhos</span></a>
+<a href="#channel"><span data-l="en">My channel</span><span data-l="pt" lang="pt-BR">Meu canal</span></a>
+<a href="#services"><span data-l="en">Services</span><span data-l="pt" lang="pt-BR">Serviços</span></a>
+<a href="#about"><span data-l="en">About</span><span data-l="pt" lang="pt-BR">Sobre</span></a>
 </nav>
+<button class="lang" id="lang" type="button"><span data-l="en">PT</span><span data-l="pt" lang="pt-BR">EN</span></button>
+<a class="btn btn--sm" href="#brief"><span data-l="en">Get a price</span><span data-l="pt" lang="pt-BR">Pedir preço</span></a>
+</div>
 </header>
-<main>
-<section class="hero section-pad">
-<div aria-hidden="true" class="hero__shapes">
-<span class="shape shape--one"></span>
-<span class="shape shape--two"></span>
-<span class="shape shape--three"></span>
-</div>
-<div class="container hero__grid hero-shell">
-<div aria-hidden="true" class="hero-reel" id="hero-reel">
-<div class="hero-reel__row hero-reel__row--one">
-<figure><img alt="" decoding="async" src="imagens/optimized/gunrun-thumb.webp"/></figure>
-<figure><img alt="" decoding="async" src="imagens/optimized/jonan-falante.webp"/></figure>
-<figure><img alt="" decoding="async" src="imagens/optimized/loucura-superman-tristesa.webp"/></figure>
-<figure><img alt="" decoding="async" src="imagens/optimized/teste-fnaf.webp"/></figure>
-<figure><img alt="" decoding="async" src="imagens/optimized/gunrun-thumb.webp"/></figure>
-<figure><img alt="" decoding="async" src="imagens/optimized/jonan-falante.webp"/></figure>
-</div>
-<div class="hero-reel__row hero-reel__row--two">
-<figure><img alt="" decoding="async" src="imagens/optimized/minecraft-solitario.webp"/></figure>
-<figure><img alt="" decoding="async" src="imagens/optimized/thumb-iceberg-minecraft.webp"/></figure>
-<figure><img alt="" decoding="async" src="imagens/optimized/cover-intenso-album.webp"/></figure>
-<figure><img alt="" decoding="async" src="imagens/optimized/dedtech-png-transa.webp"/></figure>
-<figure><img alt="" decoding="async" src="imagens/optimized/minecraft-solitario.webp"/></figure>
-<figure><img alt="" decoding="async" src="imagens/optimized/thumb-iceberg-minecraft.webp"/></figure>
-</div>
-<span class="hero-reel__label hero-reel__label--top">SELECTED_FRAMES / GAO_ARCHIVE</span>
-<span class="hero-reel__label hero-reel__label--bottom">PLAYHEAD / LIVE</span>
-</div>
-<div class="hero__copy reveal">
-<p class="eyebrow">VIDEO-FIRST PORTFOLIO // EDITING // THUMBNAILS // VISUAL CONTENT</p>
-<h1>
-<span data-lang="en">Premium edits for brands, creators and games.</span>
-<span data-lang="pt">Vídeos premium para marcas e creators.</span>
-</h1>
-<p class="hero__lead">
-<span data-lang="en">Video that holds attention. Motion that gives the idea a shape.</span>
-<span data-lang="pt">Vídeo que segura atenção. Motion que dá forma para a ideia.</span>
-</p>
-<div aria-label="Private scope after brief" class="deal-strip reveal">
-<span class="deal-strip__kicker"><span data-lang="en">Brief first</span><span data-lang="pt">Briefing</span></span>
-<strong><span data-lang="en">Private scope</span><span data-lang="pt">Escopo privado</span></strong>
-<small><span data-lang="en">no public prices</span><span data-lang="pt">sem preço público</span></small>
-</div>
-<div aria-label="Service highlights" class="hero__badges">
-<span><span data-lang="en">Video first</span><span data-lang="pt">Vídeo primeiro</span></span>
-<span><span data-lang="en">Shorts • Reels • YouTube</span><span data-lang="pt">Shorts • Reels • YouTube</span></span>
-<span><span data-lang="en">Motion + thumbnails</span><span data-lang="pt">Motion + thumbnails</span></span>
-</div>
-<div class="hero__buttons">
-<a class="btn btn--primary" href="#work"><i aria-hidden="true" class="fas fa-play"></i><span data-lang="en">Watch edits first</span><span data-lang="pt">Ver edições primeiro</span></a>
-<a class="btn btn--ghost" href="https://api.whatsapp.com/send?phone=5527997407774&amp;text=Hey%20Gao%2C%20I%20want%20a%20custom%20video%20editing%20quote.%0APlatform%3A%0AVideo%20type%3A%0AQuantity%3A%0ADeadline%3A%0AReferences%3A%0AScope%20notes%3A" rel="noopener" target="_blank"><i aria-hidden="true" class="fab fa-whatsapp"></i><span data-lang="en">Send brief</span><span data-lang="pt">Enviar briefing</span></a>
-</div>
+<main id="main">
 
+<section class="hero">
+<div class="wrap hero__in">
+<div class="hero__copy">
+<h1><span data-l="en">I edit gaming, horror and story videos people feel.</span><span data-l="pt" lang="pt-BR">Edito vídeos de games, terror e histórias que fazem sentir.</span></h1>
+<p class="lead"><span data-l="en">From raw footage to final cut for YouTube, TikTok and Shorts: pacing, motion, 3D, sound and thumbnail, all from the same person.</span><span data-l="pt" lang="pt-BR">Do material bruto ao corte final para YouTube, TikTok e Shorts: ritmo, motion, 3D, som e thumbnail, tudo feito por uma pessoa só.</span></p>
+<div class="row">
+<a class="btn" href="#brief"><span data-l="en">Get a price for my video</span><span data-l="pt" lang="pt-BR">Pedir preço do meu vídeo</span></a>
+<a class="btn btn--line" href="#work"><span data-l="en">See the work</span><span data-l="pt" lang="pt-BR">Ver trabalhos</span></a>
 </div>
-<div class="hero__panel reveal">
-<div class="deck" id="hero-deck">
-<div class="deck__bezel">
-<span class="deck__rec"><i></i>REC</span>
-<span class="deck__tc" id="deck-timecode">00:00:00:00</span>
-<span class="deck__res">4K // 23.976fps</span>
+<p class="fine"><span data-l="en">You know the price and the deadline before anything starts.</span><span data-l="pt" lang="pt-BR">Você sabe o preço e o prazo antes de qualquer coisa começar.</span></p>
 </div>
-<div class="deck__stage">
-<div class="deck__row"><b>V2</b>
-<div class="deck__track"><span class="clip" style="--w:100%">GAO.EDITVISUAL()</span></div>
+<button class="card card--hero" type="button" data-yt="psM8ihpdWho" data-title="Horror games video essay">
+<span class="card__img"><img src="imagens/site/horror-essay.webp" width="1280" height="720" alt="" fetchpriority="high"><span class="play"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-play"/></svg></span></span>
+<span class="card__txt"><b><span data-l="en">Start here: horror games video essay</span><span data-l="pt" lang="pt-BR">Comece por aqui: video essay sobre jogos de terror</span></b><small><span data-l="en">3D, VFX, motion and storytelling in one edit. In Portuguese.</span><span data-l="pt" lang="pt-BR">3D, VFX, motion e narrativa em uma edição só.</span></small></span>
+</button>
 </div>
-<div class="deck__row"><b>V1</b>
-<div class="deck__track">
-<span class="clip" style="--w:38%">HOOK</span>
-<span class="clip clip--b" style="--w:26%">CUT</span>
-<span class="clip clip--c" style="--w:20%">VFX</span>
-</div>
-</div>
-<div class="deck__row"><b>A1</b>
-<div class="deck__track deck__track--wave" aria-hidden="true" id="deck-wave"></div>
-</div>
-<div class="deck__playhead"></div>
-<p class="deck__track--txt">HOOK // CUT // CAPTION // MOTION // SOUND // THUMB</p>
-</div>
-<div class="deck__bars"><div class="smpte"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
-</div>
-</div>
+<div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</section>
 
-</div>
+<section class="clients" aria-labelledby="h-clients">
+<div class="wrap">
+<h2 class="small" id="h-clients"><span data-l="en">Creators I have worked with</span><span data-l="pt" lang="pt-BR">Criadores com quem já trabalhei</span></h2>
+<ul>
+<li><b>agoodgamer</b><span><span data-l="en">Platinum gaming, millions of views</span><span data-l="pt" lang="pt-BR">Platina em games, milhões de views</span></span></li>
+<li><b>Zedin</b><span><span data-l="en">Horror and lore, 1.7M+ views</span><span data-l="pt" lang="pt-BR">Terror e lore, 1,7M+ views</span></span></li>
+<li><b>Rentune</b><span><span data-l="en">Game stories</span><span data-l="pt" lang="pt-BR">Histórias de games</span></span></li>
+<li><b>Xoazh</b><span><span data-l="en">Gaming</span><span data-l="pt" lang="pt-BR">Games</span></span></li>
+<li><b>Fortflix</b><span><span data-l="en">Fortnite on YouTube</span><span data-l="pt" lang="pt-BR">Fortnite no YouTube</span></span></li>
+<li><b>SaoriKim</b><span><span data-l="en">Social content</span><span data-l="pt" lang="pt-BR">Conteúdo social</span></span></li>
+</ul>
 </div>
 </section>
 
-
-
-
-
-<section class="work section-pad" id="work">
-<div class="container">
-<div class="section-head reveal">
-<p class="eyebrow">VIDEO_FIRST_ARCHIVE</p>
-<h2><span data-lang="en">Watch the work. Send the brief.</span><span data-lang="pt">Veja o trabalho. Envie o briefing.</span></h2>
-<p><span data-lang="en">Shorts, YouTube, gaming, motion and VFX.</span><span data-lang="pt">Shorts, YouTube, gaming, motion e VFX.</span></p>
-</div>
-
-<h3 class="gallery-title reveal"><span data-lang="en">Video edits — real client/content examples</span><span data-lang="pt">Edições de vídeo — exemplos reais de conteúdo</span></h3>
-<p class="video-preview-note reveal">
-<span data-lang="en">Click a card to watch the full video.</span>
-<span data-lang="pt">Clique em um card para ver o vídeo completo.</span>
-</p>
-<div aria-label="Video category filters" class="filter-row reveal" data-gallery-filter="video-gallery">
-<button class="filter-chip active" data-filter="all" type="button"><span data-lang="en">All videos</span><span data-lang="pt">Todos</span></button>
-<button class="filter-chip" data-filter="featured" type="button"><span data-lang="en">Best proof</span><span data-lang="pt">Melhores provas</span></button>
-<button class="filter-chip" data-filter="shorts" type="button"><span data-lang="en">TikTok/Shorts</span><span data-lang="pt">TikTok/Shorts</span></button>
-<button class="filter-chip" data-filter="essay" type="button"><span data-lang="en">Video essays/lore</span><span data-lang="pt">Video essay/lore</span></button>
-<button class="filter-chip" data-filter="gaming" type="button"><span data-lang="en">Gaming</span><span data-lang="pt">Gaming</span></button>
-<button class="filter-chip" data-filter="motion" type="button"><span data-lang="en">Motion/3D/VFX</span><span data-lang="pt">Motion/3D/VFX</span></button>
-</div>
-<div aria-label="Video portfolio gallery" class="gallery gallery--video" id="video-gallery"></div>
-<h3 class="gallery-title reveal"><span data-lang="en">Design categories — thumbnails, covers and identity</span><span data-lang="pt">Categorias de design — thumbnails, capas e identidade</span></h3>
-<p class="video-preview-note reveal">
-<span data-lang="en">Thumbnails, covers and visuals made to sell the click.</span>
-<span data-lang="pt">Thumbnails, capas e visuais feitos para vender o clique.</span>
-</p>
-<div aria-label="Design category filters" class="filter-row reveal" data-gallery-filter="design-gallery">
-<button class="filter-chip active" data-filter="all" type="button"><span data-lang="en">All design</span><span data-lang="pt">Todos</span></button>
-<button class="filter-chip" data-filter="thumbnail" type="button"><span data-lang="en">Thumbnails</span><span data-lang="pt">Thumbnails</span></button>
-<button class="filter-chip" data-filter="cover" type="button"><span data-lang="en">Covers/Social</span><span data-lang="pt">Capas/Social</span></button>
-<button class="filter-chip" data-filter="identity" type="button"><span data-lang="en">Identity/character</span><span data-lang="pt">Identidade/personagem</span></button>
-<button class="filter-chip" data-filter="brand" type="button"><span data-lang="en">Brand/graphic</span><span data-lang="pt">Marca/gráfico</span></button>
-</div>
-<div aria-label="Design portfolio gallery" class="gallery gallery--design" id="design-gallery"></div>
+<section class="sec" id="work">
+<div class="wrap">
+<div class="head"><h2><span data-l="en">Judge me by the edits</span><span data-l="pt" lang="pt-BR">Me julgue pelas edições</span></h2><p><span data-l="en">Press any video to watch it right here.</span><span data-l="pt" lang="pt-BR">Toque em qualquer vídeo para assistir aqui mesmo.</span></p></div>
+<div class="grid grid--3" id="g-videos"></div>
+<h3 class="sub"><span data-l="en">Shorts, Reels and TikTok</span><span data-l="pt" lang="pt-BR">Shorts, Reels e TikTok</span></h3>
+<div class="grid grid--shorts" id="g-shorts"></div>
+<h3 class="sub"><span data-l="en">Thumbnails</span><span data-l="pt" lang="pt-BR">Thumbnails</span></h3>
+<div class="grid grid--4" id="g-thumbs"></div>
+<h3 class="sub"><span data-l="en">Covers, characters and logos</span><span data-l="pt" lang="pt-BR">Capas, personagens e logos</span></h3>
+<div class="grid grid--4" id="g-arte"></div>
+<noscript><p>The gallery needs JavaScript. You can also watch the videos at <a href="https://www.youtube.com/@GaoTistic">youtube.com/@GaoTistic</a>.</p></noscript>
 </div>
 </section>
 
-
-
-<section class="services section-pad" id="services">
-<div class="container">
-<div class="section-head">
-<p class="eyebrow">SERVICES</p>
-<h2><span data-lang="en">What I can make for you.</span><span data-lang="pt">O que posso criar para você.</span></h2>
-<p><span data-lang="en">Video editing comes first. Motion and design support the idea.</span><span data-lang="pt">A edição de vídeo vem primeiro. Motion e design reforçam a ideia.</span></p>
+<section class="sec channel" id="channel">
+<div class="wrap channel__in">
+<div class="channel__copy">
+<img src="imagens/site/canal-avatar.webp" width="160" height="160" alt="" loading="lazy">
+<h2><span data-l="en">I put my own face on it too</span><span data-l="pt" lang="pt-BR">Eu também coloco minha cara</span></h2>
+<p><span data-l="en">GaoTistic is my YouTube channel: personal essays about games and internet mysteries, in English, with me on camera. I know what it is like to press publish and wait.</span><span data-l="pt" lang="pt-BR">GaoTistic é meu canal no YouTube: ensaios pessoais sobre games e mistérios da internet, em inglês, comigo em frente à câmera. Eu sei como é apertar publicar e esperar.</span></p>
+<a class="btn btn--line" href="https://www.youtube.com/@GaoTistic" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-youtube"/></svg><span data-l="en">Visit GaoTistic</span><span data-l="pt" lang="pt-BR">Visitar o GaoTistic</span></a>
 </div>
-<div class="services-grid">
-<article class="service-card">
-<span class="tag">01 / SHORT-FORM</span>
-<h3><span data-lang="en">TikTok, Reels &amp; Shorts</span><span data-lang="pt">TikTok, Reels e Shorts</span></h3>
-<p><span data-lang="en">Fast, clear edits built around the hook and the platform.</span><span data-lang="pt">Edições rápidas e claras, pensadas para o gancho e a plataforma.</span></p>
-<ul><li><span data-lang="en">Hook-first cuts</span><span data-lang="pt">Cortes com foco no hook</span></li><li><span data-lang="en">Captions, motion and sound</span><span data-lang="pt">Legendas, motion e som</span></li></ul>
-</article>
-<article class="service-card service-card--featured">
-<span class="tag">02 / YOUTUBE</span>
-<h3><span data-lang="en">Long-form, gaming &amp; essays</span><span data-lang="pt">Long-form, gaming e essays</span></h3>
-<p><span data-lang="en">Storytelling, pacing and atmosphere for videos people want to finish.</span><span data-lang="pt">Storytelling, ritmo e atmosfera para vídeos que dão vontade de terminar.</span></p>
-<ul><li><span data-lang="en">Gameplay and commentary</span><span data-lang="pt">Gameplay e comentários</span></li><li><span data-lang="en">Lore, essays and narrative edits</span><span data-lang="pt">Lore, essays e edição narrativa</span></li></ul>
-</article>
-<article class="service-card">
-<span class="tag">03 / MOTION &amp; DESIGN</span>
-<h3><span data-lang="en">Motion, VFX &amp; thumbnails</span><span data-lang="pt">Motion, VFX e thumbnails</span></h3>
-<p><span data-lang="en">Distinct visual treatments when the project needs more than a clean cut.</span><span data-lang="pt">Tratamento visual próprio quando o projeto precisa de mais do que bons cortes.</span></p>
-<ul><li><span data-lang="en">Motion manga and visual effects</span><span data-lang="pt">Motion manga e efeitos visuais</span></li><li><span data-lang="en">Thumbnails and visual assets</span><span data-lang="pt">Thumbnails e peças visuais</span></li></ul>
-</article>
-</div>
-<div class="services__bottom">
-<p><span data-lang="en">Have a project in mind? Send the platform, deadline and a reference.</span><span data-lang="pt">Tem um projeto em mente? Envie a plataforma, o prazo e uma referência.</span></p>
-<a class="btn btn--primary contact-choice-trigger" href="#"><i aria-hidden="true" class="fas fa-paper-plane"></i><span data-lang="en">Send a brief</span><span data-lang="pt">Enviar briefing</span></a>
-</div>
+<div class="grid grid--2" id="g-canal"></div>
 </div>
 </section>
-<section class="about section-pad" id="about">
-<div class="container about__grid">
-<div class="about__image reveal">
-<picture>
-<source srcset="imagens/optimized/20260430-194126.webp" type="image/webp"/>
-<img alt="Gao, video editor, motion designer and thumbnail designer" decoding="async" height="1100" loading="lazy" src="imagens/20260430_194126.png" width="769"/>
-</picture>
+
+<section class="sec" id="services">
+<div class="wrap">
+<div class="head"><h2><span data-l="en">What you can hand over to me</span><span data-l="pt" lang="pt-BR">O que você pode deixar comigo</span></h2></div>
+<div class="serv">
+<div><h3><span data-l="en">YouTube videos</span><span data-l="pt" lang="pt-BR">Vídeos de YouTube</span></h3><p><span data-l="en">Gaming, essays, lore and commentary. I find the story in the footage, set the pace and build the atmosphere with sound.</span><span data-l="pt" lang="pt-BR">Games, ensaios, lore e comentário. Encontro a história no material, dou o ritmo e crio a atmosfera com som.</span></p></div>
+<div><h3><span data-l="en">Shorts, Reels and TikTok</span><span data-l="pt" lang="pt-BR">Shorts, Reels e TikTok</span></h3><p><span data-l="en">The hook comes first, then captions, motion and sound that keep a small screen busy without tiring anyone.</span><span data-l="pt" lang="pt-BR">O gancho vem primeiro. Depois, legenda, motion e som que prendem numa tela pequena sem cansar.</span></p></div>
+<div><h3><span data-l="en">Motion, 3D and thumbnails</span><span data-l="pt" lang="pt-BR">Motion, 3D e thumbnails</span></h3><p><span data-l="en">Motion manga, pixel art, VFX and Blender scenes, plus the thumbnail that gets the video opened.</span><span data-l="pt" lang="pt-BR">Motion manga, pixel art, VFX e cenas no Blender, além da thumbnail que faz o vídeo ser aberto.</span></p></div>
 </div>
-<div class="about__copy reveal">
-<p class="eyebrow">ENTITY_PROFILE</p>
-<h2><span data-lang="en">Internet visuals. Retention logic.</span><span data-lang="pt">Visual de internet. Lógica de retenção.</span></h2>
-<p><span data-lang="en">Video editing, motion design and sound — with a focus on gaming, storytelling and internet culture.</span><span data-lang="pt">Edição de vídeo, motion design e som — com foco em games, storytelling e cultura da internet.</span></p>
-<div aria-label="Tools and skills" class="chips">
-<span>Premiere Pro</span><span>After Effects</span><span>Blender</span><span>Motion Design</span><span>Sound Design</span><span>Video Editing</span>
+<ol class="steps">
+<li><b><span data-l="en">You send the idea</span><span data-l="pt" lang="pt-BR">Você manda a ideia</span></b><span><span data-l="en">Platform, deadline and one reference are enough.</span><span data-l="pt" lang="pt-BR">Plataforma, prazo e uma referência já bastam.</span></span></li>
+<li><b><span data-l="en">I reply with price and deadline</span><span data-l="pt" lang="pt-BR">Eu respondo com preço e prazo</span></b><span><span data-l="en">If it does not fit, you owe nothing.</span><span data-l="pt" lang="pt-BR">Se não servir, você não deve nada.</span></span></li>
+<li><b><span data-l="en">You watch, we adjust</span><span data-l="pt" lang="pt-BR">Você assiste, a gente ajusta</span></b><span><span data-l="en">Then you get the final file, ready to post.</span><span data-l="pt" lang="pt-BR">Depois você recebe o arquivo final, pronto para postar.</span></span></li>
+</ol>
 </div>
-<div class="client-proof reveal" id="clients">
-<h3><span data-lang="en">Worked with</span><span data-lang="pt">Com quem trabalhei</span></h3>
-<div class="client-grid" aria-label="Creators and channels already served">
-<span><b>agoodgamer</b><small><span data-lang="en">Platinum gaming • millions of views</span><span data-lang="pt">Platina gaming • milhões de views</span></small></span>
-<span><b>Zedin</b><small><span data-lang="en">Horror/lore • 1.7M+ views</span><span data-lang="pt">Terror/lore • 1,7M+ views</span></small></span>
-<span><b>Rentune</b><small><span data-lang="en">Gaming storytelling</span><span data-lang="pt">Storytelling gaming</span></small></span>
-<span><b>Xoazh</b><small><span data-lang="en">Gaming content</span><span data-lang="pt">Conteúdo gaming</span></small></span>
-<span><b>Fortflix</b><small><span data-lang="en">Fortnite / YouTube</span><span data-lang="pt">Fortnite / YouTube</span></small></span>
-<span><b>SaoriKim</b><small><span data-lang="en">Social content</span><span data-lang="pt">Conteúdo social</span></small></span>
-</div>
+</section>
+
+<section class="sec about" id="about">
+<div class="wrap about__in">
+<img src="imagens/site/gao.webp" width="576" height="720" loading="lazy" alt="Gao, with blue hair and glasses, talking to the camera">
+<div>
+<h2><span data-l="en">Hi, I'm Gao</span><span data-l="pt" lang="pt-BR">Oi, eu sou Gao</span></h2>
+<p><span data-l="en">I grew up on games and strange corners of the internet, and that is still what I edit best: horror, lore, Minecraft, FNAF, anime, stories that stay with you.</span><span data-l="pt" lang="pt-BR">Cresci com games e com os cantos estranhos da internet, e ainda é isso que edito melhor: terror, lore, Minecraft, FNAF, anime, histórias que ficam com você.</span></p>
+<p><span data-l="en">I work remotely from Brazil, in English and Portuguese, on single videos or as the regular editor of a channel.</span><span data-l="pt" lang="pt-BR">Trabalho remoto, do Brasil, em português e inglês, em vídeos avulsos ou como editor fixo de um canal.</span></p>
+<p class="tools">Premiere Pro, After Effects, Blender, Photoshop</p>
+<div class="faq">
+<details><summary><span data-l="en">How much does it cost?</span><span data-l="pt" lang="pt-BR">Quanto custa?</span></summary><p><span data-l="en">It depends on length, complexity and deadline, so I price each project from the brief. You see the number before deciding.</span><span data-l="pt" lang="pt-BR">Depende da duração, da complexidade e do prazo, então faço o preço de cada projeto pelo briefing. Você vê o valor antes de decidir.</span></p></details>
+<details><summary><span data-l="en">What do you need from me?</span><span data-l="pt" lang="pt-BR">O que você precisa de mim?</span></summary><p><span data-l="en">Your footage or script, where it will be posted, and a video you like. If you only have an idea, send that.</span><span data-l="pt" lang="pt-BR">Seu material ou roteiro, onde vai ser postado e um vídeo que você gosta. Se só tem a ideia, manda a ideia.</span></p></details>
+<details><summary><span data-l="en">Can you be my regular editor?</span><span data-l="pt" lang="pt-BR">Você pode ser meu editor fixo?</span></summary><p><span data-l="en">Yes. Pick "Every month" in the brief and tell me how many videos you post.</span><span data-l="pt" lang="pt-BR">Sim. Escolha "Todo mês" no briefing e me diga quantos vídeos você posta.</span></p></details>
 </div>
 </div>
 </div>
 </section>
 
-<section class="contact section-pad" id="contact">
-<div class="container contact__box reveal">
-<p class="eyebrow">ESTABLISH_CONNECTION</p>
-<h2><span data-lang="en">Ready to make better videos?</span><span data-lang="pt">Pronto para vídeos melhores?</span></h2>
-<p><span data-lang="en">Send platform, deadline and references.</span><span data-lang="pt">Envie plataforma, prazo e referências.</span></p>
-<div class="contact__actions">
-<a class="btn btn--primary contact-choice-trigger" href="#"><i aria-hidden="true" class="fab fa-whatsapp"></i><span data-lang="en">Send brief</span><span data-lang="pt">Enviar briefing</span></a>
-<a class="btn btn--ghost" href="https://x.com/gaoeditor" rel="noopener" target="_blank"><i aria-hidden="true" class="fab fa-x-twitter"></i> X/Twitter</a>
-<a class="btn btn--ghost" href="https://instagram.com/angelismo_gao" rel="noopener" target="_blank"><i aria-hidden="true" class="fab fa-instagram"></i> Instagram</a>
-<a class="btn btn--ghost" href="mailto:autenticogums@gmail.com"><i aria-hidden="true" class="fas fa-envelope"></i> Email</a>
+<section class="sec brief" id="brief">
+<div class="wrap brief__in">
+<div>
+<h2><span data-l="en">Tell me about your video</span><span data-l="pt" lang="pt-BR">Me conta do seu vídeo</span></h2>
+<p><span data-l="en">Three taps and the message writes itself. You read it before sending.</span><span data-l="pt" lang="pt-BR">Três toques e a mensagem se escreve sozinha. Você lê antes de enviar.</span></p>
+<ul class="links">
+<li><a href="mailto:autenticogums@gmail.com"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg>autenticogums@gmail.com</a></li>
+<li><a href="https://www.instagram.com/gaotistic/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg>@gaotistic</a></li>
+<li><a href="https://www.youtube.com/@GaoTistic" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-youtube"/></svg>@GaoTistic</a></li>
+<li><a href="https://x.com/gaoeditor" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-x"/></svg>@gaoeditor</a></li>
+<li><button type="button" id="discord"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-discord"/></svg><span id="discord-t">gaojoia</span></button></li>
+</ul>
 </div>
+<form id="form">
+<fieldset><legend><span data-l="en">What do you need?</span><span data-l="pt" lang="pt-BR">Do que você precisa?</span></legend><div class="opts"><label class="opt"><input type="radio" name="tipo" value="0"><span><span data-l="en">YouTube video</span><span data-l="pt" lang="pt-BR">Vídeo de YouTube</span></span></label><label class="opt"><input type="radio" name="tipo" value="1"><span><span data-l="en">Shorts / Reels</span><span data-l="pt" lang="pt-BR">Shorts / Reels</span></span></label><label class="opt"><input type="radio" name="tipo" value="2"><span><span data-l="en">Motion / 3D</span><span data-l="pt" lang="pt-BR">Motion / 3D</span></span></label><label class="opt"><input type="radio" name="tipo" value="3"><span><span data-l="en">Thumbnail</span><span data-l="pt" lang="pt-BR">Thumbnail</span></span></label></div></fieldset>
+<fieldset><legend><span data-l="en">How often?</span><span data-l="pt" lang="pt-BR">Com que frequência?</span></legend><div class="opts"><label class="opt"><input type="radio" name="freq" value="0"><span><span data-l="en">Just once</span><span data-l="pt" lang="pt-BR">Só uma vez</span></span></label><label class="opt"><input type="radio" name="freq" value="1"><span><span data-l="en">A few videos</span><span data-l="pt" lang="pt-BR">Alguns vídeos</span></span></label><label class="opt"><input type="radio" name="freq" value="2"><span><span data-l="en">Every month</span><span data-l="pt" lang="pt-BR">Todo mês</span></span></label></div></fieldset>
+<fieldset><legend><span data-l="en">When do you need it?</span><span data-l="pt" lang="pt-BR">Para quando?</span></legend><div class="opts"><label class="opt"><input type="radio" name="prazo" value="0"><span><span data-l="en">This week</span><span data-l="pt" lang="pt-BR">Esta semana</span></span></label><label class="opt"><input type="radio" name="prazo" value="1"><span><span data-l="en">This month</span><span data-l="pt" lang="pt-BR">Este mês</span></span></label><label class="opt"><input type="radio" name="prazo" value="2"><span><span data-l="en">No rush</span><span data-l="pt" lang="pt-BR">Sem pressa</span></span></label></div></fieldset>
+<label class="lab" for="nota"><span data-l="en">Link or details (optional)</span><span data-l="pt" lang="pt-BR">Link ou detalhes (opcional)</span></label>
+<textarea id="nota" rows="3" maxlength="800"></textarea>
+<div class="row">
+<a class="btn" id="go-wa" href="https://wa.me/5527997407774" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg><span data-l="en">Continue on WhatsApp</span><span data-l="pt" lang="pt-BR">Continuar no WhatsApp</span></a>
+<a class="btn btn--line" id="go-mail" href="mailto:autenticogums@gmail.com"><span data-l="en">Send by email</span><span data-l="pt" lang="pt-BR">Enviar por email</span></a>
+</div>
+</form>
 </div>
 </section>
-
 </main>
-<a aria-label="Choose where to send message" class="float-quote contact-choice-trigger" href="#"><i aria-hidden="true" class="fab fa-whatsapp"></i></a>
-<footer class="footer">
-<div class="container footer__grid">
-<p>© 2026 Gao_. System online. <a href="https://x.com/gaoeditor" rel="noopener" target="_blank">@gaoeditor</a></p>
-<a href="#top"><span data-lang="en">Back to top</span><span data-lang="pt">Voltar ao topo</span></a>
-</div>
-</footer>
-<div aria-hidden="true" aria-labelledby="contact-title" aria-modal="true" class="contact-choice-modal" id="contact-choice-modal" role="dialog">
-<div class="contact-choice__panel">
-<button aria-label="Close contact options" class="modal-close" id="contact-choice-close" type="button"><i aria-hidden="true" class="fas fa-times"></i></button>
-<p class="eyebrow">TRANSMISSION_CHANNEL</p>
-<h2 id="contact-title"><span data-lang="en">Pick where to send your brief</span><span data-lang="pt">Escolha onde enviar seu briefing</span></h2>
-<p><span data-lang="en">Send platform, deadline, references and notes.</span><span data-lang="pt">Envie plataforma, prazo, referências e observações.</span></p>
-<div class="contact-choice__grid">
-<a class="contact-option contact-option--hot" href="https://api.whatsapp.com/send?phone=5527997407774&amp;text=Hey%20Gao%2C%20I%20want%20a%20custom%20video%20editing%20quote.%0APlatform%3A%0AVideo%20type%3A%0AQuantity%3A%0ADeadline%3A%0AReferences%3A%0AScope%20notes%3A" rel="noopener" target="_blank"><i aria-hidden="true" class="fab fa-whatsapp"></i><strong>WhatsApp</strong><span data-lang="en">Fastest brief</span><span data-lang="pt">Briefing mais rápido</span></a>
-<a class="contact-option" href="mailto:autenticogums@gmail.com?subject=Project%20Quote%20-%20Video%20Editing%20/%20Motion%20Design&amp;body=Hey%20Gao%2C%20I%20saw%20your%20portfolio%20and%20I%20want%20to%20talk%20about%20a%20project.%0A%0APlatform%3A%0ADeadline%3A%0AQuantity%3A%0AReferences%3A%0AScope%20notes%3A"><i aria-hidden="true" class="fas fa-envelope"></i><strong>Email</strong><span data-lang="en">Best for detailed briefs</span><span data-lang="pt">Melhor para briefing</span></a>
-<a class="contact-option" href="https://x.com/gaoeditor" rel="noopener" target="_blank"><i aria-hidden="true" class="fab fa-x-twitter"></i><strong>X / Twitter</strong><span data-lang="en">Follow and DM @gaoeditor</span><span data-lang="pt">Siga e chame @gaoeditor</span></a>
-<a class="contact-option" href="https://instagram.com/angelismo_gao" rel="noopener" target="_blank"><i aria-hidden="true" class="fab fa-instagram"></i><strong>Instagram</strong><span data-lang="en">Quick social contact</span><span data-lang="pt">Contato social rápido</span></a>
-<a class="contact-option contact-option--custom" href="https://api.whatsapp.com/send?phone=5527997407774&amp;text=Hey%20Gao%2C%20I%20want%20a%20custom%20video%20editing%20quote.%0APlatform%3A%0AVideo%20type%3A%0AQuantity%3A%0ADeadline%3A%0AReferences%3A%0AScope%20notes%3A" rel="noopener" target="_blank"><i aria-hidden="true" class="fas fa-wand-magic-sparkles"></i><strong>Custom project</strong><span data-lang="en">Video + design + deadline</span><span data-lang="pt">Vídeo + design + prazo</span></a>
-<button class="contact-option discord-copy" data-discord="gaojoia" type="button"><i aria-hidden="true" class="fab fa-discord"></i><strong>Discord</strong><span data-lang="en">Click to copy</span><span data-lang="pt">Clique para copiar</span></button>
-</div>
-<small><span data-lang="en">Scope after brief.</span><span data-lang="pt">Escopo após briefing.</span></small>
-</div>
-</div>
-<div aria-hidden="true" aria-label="Portfolio preview" aria-modal="true" class="lightbox" id="lightbox" role="dialog">
-<div class="lightbox__content">
-<button aria-label="Close preview" class="modal-close lightbox__close" id="lightbox-close" type="button"><i aria-hidden="true" class="fas fa-times"></i></button>
-<div class="lightbox__body" id="lightbox-body"></div>
-</div>
-</div>
-<script src="gallery-data.js"></script>
+<footer class="foot"><div class="wrap"><span>© 2026 Gao</span><a href="#top"><span data-l="en">Back to top</span><span data-l="pt" lang="pt-BR">Voltar ao topo</span></a></div></footer>
+<dialog id="box"><button type="button" id="box-x" aria-label="Close">×</button><div id="box-in"></div></dialog>
+<script src="projetos.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

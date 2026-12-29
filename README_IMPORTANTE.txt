@@ -1,30 +1,21 @@
-GAO PORTFOLIO — VERSÃO ENXUTA E RESPONSIVA
+GAO PORTFOLIO
 
-Estrutura:
-- Abertura direta com acesso imediato aos trabalhos.
-- Galeria de vídeos e projetos visuais com filtros.
-- Serviços resumidos em três categorias.
-- Sobre, canais de contato e briefing.
+Arquivos que o site usa:
+- index.html   textos da página (cada texto tem a versão data-l="en" e data-l="pt")
+- style.css    visual
+- script.js    galerias, player, idioma e briefing
+- projetos.js  lista de vídeos e artes
+- imagens/site e imagens/optimized   imagens
+
+Adicionar um vídeo:
+1. Salve a capa em imagens/site como .webp (800x450, ou 540x960 para Shorts).
+2. Em projetos.js, copie um bloco e troque o id do YouTube, img e os textos.
 
 Idioma:
-- Inglês como padrão.
-- Botão EN/PT para alternar entre inglês e português.
-- A escolha fica salva no navegador.
+- Abre em português para navegadores em português e em inglês para os demais.
+- ?lang=pt e ?lang=en forçam o idioma. O botão do topo salva a escolha.
 
-Desempenho:
-- Prévia de vídeo do YouTube apenas ao passar o mouse ou focar o card no desktop.
-- No celular, os cards usam thumbnails; o vídeo abre após o toque.
-- Conexões lentas e modo de economia de dados também ficam em modo thumbnail.
-- Animações decorativas reduzidas e preferência de movimento do sistema respeitada.
-- Imagens da galeria usam WebP em imagens/optimized/.
+Publicar: todo push na branch main vai ao ar pelo Vercel.
 
-Deploy:
-1. Publique a pasta raiz no Vercel.
-2. A página inicial é index.html.
-3. Após mudanças, atualize a página com Ctrl+F5 caso o navegador mantenha cache antigo.
-
-Atualizar a galeria:
-- Adicione links do YouTube em videos.txt.
-- Adicione imagens em imagens/.
-- Rode python atualizar_gallery.py.
-- Com Pillow instalado, o script gera versões WebP em imagens/optimized/.
+Da versão antiga, não usados pela página: gallery-data.js, atualizar_gallery.py,
+build_portfolio.py, videos.txt e urls_extraidos_portfolio.*
